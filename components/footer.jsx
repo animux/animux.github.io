@@ -19,16 +19,16 @@ export default function Footer() {
         Copyright &copy; {new Date().getFullYear()} Animux.
       </div>
       <div className="flex flex-row gap-2">
-        <Link href={"mailto:hello@animux.dev"} target="_blank">
+        <Link href={"mailto:animux.dev@gmail.com"} target="_blank">
           <LuMail className="w-8 h-8" />
         </Link>
-        <Link href={"https://www.instagram.com/aminullll"} target="_blank">
+        <Link href={"https://www.instagram.com/animux.dev"} target="_blank">
           <LuInstagram className="w-8 h-8" />
         </Link>
-        <Link href={"https://www.facebook.com/devanimux"} target="_blank">
+        <Link href={"https://www.facebook.com/animux.dev"} target="_blank">
           <LuFacebook className="w-8 h-8" />
         </Link>
-        <Link href="https://www.linkedin.com/in/animux" target="_blank">
+        <Link href="https://www.linkedin.com/company/animuxdev" target="_blank">
           <LuLinkedin className="w-8 h-8" />
         </Link>
         <Link href={"https://www.github.com/animux"} target="_blank">
